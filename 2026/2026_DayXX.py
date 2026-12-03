@@ -6,7 +6,7 @@ from collections import *
 import time
 start_time = time.time()
 
-f = open("inputs/2025_XX.txt", "r+").read().splitlines()
+f = open("inputs/2026_XX.txt", "r+").read().splitlines()
 
 total = 0
 
